@@ -1,0 +1,36 @@
+{
+  "start_utc": "2026-12-19T15:49:08.534834+00:00",
+  "versions": {
+    "Python": "3.13.18",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "sklearn": "1.6.1",
+    "matplotlib": "3.10.0"
+  },
+  "source": "https://archive.ics.uci.edu/static/public/967/phiusiil+phishing+url+dataset.zip",
+  "sha256": "0a639fd03aea6308c5b1c10c92aa23c2ce1505447a9137271865cd0badc9a59a",
+  "rows": 235795,
+  "removed": 425,
+  "features": [
+    "length",
+    "dots",
+    "digits",
+    "hyphens",
+    "longest_part",
+    "suffix_length",
+    "distinct",
+    "digit_share",
+    "ipv4_shape"
+  ],
+  "shared_groups": 0,
+  "split": "GroupShuffleSplit, test_size=0.20, random_state=42",
+  "threshold": 0.5,
+  "positive": "phishing = 1",
+  "models": {
+    "Logistic regression": "Pipeline(steps=[('standardscaler', StandardScaler()),\n                ('logisticregression', LogisticRegression(max_iter=1000))])",
+    "Decision tree": "DecisionTreeClassifier(max_depth=8, min_samples_leaf=20, random_state=42)",
+    "Random forest": "RandomForestClassifier(max_depth=14, min_samples_leaf=5, n_jobs=2,\n                       random_state=42)"
+  },
+  "hypothetical_prevalence": 0.01,
+  "volume": 10000
+}
